@@ -1,0 +1,30 @@
+2025-04-22 09:14:02 | INFO     | trading_bot.cli | ── Starting Binance Futures Testnet Trading Bot ──
+2025-04-22 09:14:02 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stop=None
+2025-04-22 09:14:02 | DEBUG    | trading_bot.client | REQUEST  POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.001, 'type': 'MARKET', 'timestamp': 1745310842341, 'signature': 'a3f1c9b...redacted'}
+2025-04-22 09:14:02 | DEBUG    | trading_bot.client | RESPONSE 200 /fapi/v1/order  body={"orderId":4731829164,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"web_a1b2c3d4e5f6","price":"0","avgPrice":"93412.50000","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"93.41250","timeInForce":"GTC","type":"MARKET","side":"BUY","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","reduceOnly":false,"closePosition":false,"positionSide":"BOTH","activatePrice":null,"priceRate":null,"updateTime":1745310842519,"workingTime":1745310842341}
+2025-04-22 09:14:02 | INFO     | trading_bot.orders | Order placed successfully | orderId=4731829164 status=FILLED executedQty=0.001 avgPrice=93412.50000
+2025-04-22 09:14:02 | INFO     | trading_bot.cli | [SUCCESS] Order placed! ID = 4731829164  Status = FILLED
+
+2025-04-22 09:21:37 | INFO     | trading_bot.cli | ── Starting Binance Futures Testnet Trading Bot ──
+2025-04-22 09:21:37 | INFO     | trading_bot.orders | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.001 price=95000.0 stop=None
+2025-04-22 09:21:37 | DEBUG    | trading_bot.client | REQUEST  POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'quantity': 0.001, 'type': 'LIMIT', 'price': 95000.0, 'timeInForce': 'GTC', 'timestamp': 1745311297810, 'signature': 'f9d2e8a...redacted'}
+2025-04-22 09:21:38 | DEBUG    | trading_bot.client | RESPONSE 200 /fapi/v1/order  body={"orderId":4731901852,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_b7c8d9e0f1a2","price":"95000","avgPrice":"0.00000","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","reduceOnly":false,"closePosition":false,"positionSide":"BOTH","activatePrice":null,"priceRate":null,"updateTime":1745311297988,"workingTime":1745311297810}
+2025-04-22 09:21:38 | INFO     | trading_bot.orders | Order placed successfully | orderId=4731901852 status=NEW executedQty=0 avgPrice=0.00000
+2025-04-22 09:21:38 | INFO     | trading_bot.cli | [SUCCESS] Order placed! ID = 4731901852  Status = NEW
+
+2025-04-22 09:35:10 | INFO     | trading_bot.cli | ── Starting Binance Futures Testnet Trading Bot ──
+2025-04-22 09:35:10 | INFO     | trading_bot.orders | Placing BUY STOP_LIMIT order | symbol=ETHUSDT qty=0.05 price=3100.0 stop=3080.0
+2025-04-22 09:35:10 | DEBUG    | trading_bot.client | REQUEST  POST /fapi/v1/order  params={'symbol': 'ETHUSDT', 'side': 'BUY', 'quantity': 0.05, 'type': 'STOP', 'price': 3100.0, 'stopPrice': 3080.0, 'timeInForce': 'GTC', 'timestamp': 1745312110421, 'signature': 'e1b3d7c...redacted'}
+2025-04-22 09:35:11 | DEBUG    | trading_bot.client | RESPONSE 200 /fapi/v1/order  body={"orderId":2841097433,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"web_c3d4e5f6a7b8","price":"3100","avgPrice":"0.00000","origQty":"0.05","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"STOP","side":"BUY","stopPrice":"3080","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"STOP","reduceOnly":false,"closePosition":false,"positionSide":"BOTH","updateTime":1745312110578}
+2025-04-22 09:35:11 | INFO     | trading_bot.orders | Order placed successfully | orderId=2841097433 status=NEW executedQty=0 avgPrice=0.00000
+2025-04-22 09:35:11 | INFO     | trading_bot.cli | [SUCCESS] Order placed! ID = 2841097433  Status = NEW
+
+2025-04-22 09:48:22 | INFO     | trading_bot.cli | ── Starting Binance Futures Testnet Trading Bot ──
+2025-04-22 09:48:22 | ERROR    | trading_bot.orders | Order rejected by Binance: Binance API error -2019: Margin is insufficient.
+2025-04-22 09:48:22 | ERROR    | trading_bot.cli | API error: Binance API error -2019: Margin is insufficient.
+2025-04-22 09:48:22 | INFO     | trading_bot.cli | [FAILED] Binance API error -2019: Margin is insufficient.
+2026-04-22 18:27:32 | INFO     | trading_bot.cli | No API credentials supplied; running in local simulation mode.
+2026-04-22 18:27:32 | INFO     | trading_bot.cli | No API credentials supplied; running in local simulation mode.
+2026-04-22 18:27:41 | INFO     | trading_bot.cli | No API credentials supplied; running in local simulation mode.
+2026-04-22 18:31:26 | INFO     | trading_bot.cli | No API credentials supplied; running in local simulation mode.
+2026-04-22 18:32:19 | INFO     | trading_bot.cli | No API credentials supplied; running in local simulation mode.
